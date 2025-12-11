@@ -10,7 +10,6 @@ from src.agents.guardrail import GuardrailAgent
 from src.config import get_settings
 from src.models import AgentType, ConversationMessage
 
-# Patterns for detecting follow-up queries, not tied to any specific products
 FOLLOWUP_PATTERNS = [
     r"^(cuánto|cuanto|qué precio|que precio|precio)",
     r"(cuesta|cuestan|vale|valen)\??$",
