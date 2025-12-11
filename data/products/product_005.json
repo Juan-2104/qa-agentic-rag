@@ -1,0 +1,28 @@
+{
+    "id": "PROD-005",
+    "nombre": "Tablet ProDraw 12",
+    "categoria": "Tablets",
+    "precio": 649.99,
+    "moneda": "USD",
+    "descripcion": "La Tablet ProDraw 12 está diseñada para artistas y profesionales creativos. Pantalla de 12.9 pulgadas con tecnología de lápiz de precisión, sensibilidad a 8192 niveles de presión y latencia ultra baja.",
+    "especificaciones": {
+        "pantalla": "12.9 pulgadas Liquid Retina XDR",
+        "resolucion": "2732x2048 pixels, 264ppi",
+        "procesador": "M2 chip",
+        "ram": "8GB",
+        "almacenamiento": "128GB / 256GB / 512GB",
+        "lapiz": "Incluido - 8192 niveles de presión, detección de inclinación",
+        "bateria": "10 horas uso activo",
+        "peso": "682g",
+        "camaras": "12MP trasera, 12MP frontal con Center Stage"
+    },
+    "accesorios_compatibles": ["Teclado magnético", "Soporte de escritorio", "Funda premium"],
+    "stock": 95,
+    "garantia": "2 años",
+    "envio_gratis": true,
+    "tiempo_envio": "2-4 días hábiles",
+    "calificacion": 4.8,
+    "reviews": 720,
+    "tags": ["tablet", "dibujo", "diseño", "profesional", "artista", "creatividad"]
+}
+

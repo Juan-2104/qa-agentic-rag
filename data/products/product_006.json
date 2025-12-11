@@ -1,0 +1,30 @@
+{
+    "id": "PROD-006",
+    "nombre": "Cámara Mirrorless Alpha 7",
+    "categoria": "Fotografía",
+    "precio": 1899.99,
+    "moneda": "USD",
+    "descripcion": "La Alpha 7 es una cámara mirrorless full-frame para fotógrafos profesionales y entusiastas serios. Sensor de 42.4MP, grabación 4K 60fps y sistema de autofocus con seguimiento de ojos en tiempo real.",
+    "especificaciones": {
+        "sensor": "Full-frame CMOS 42.4MP",
+        "procesador_imagen": "BIONZ XR",
+        "iso": "100-51200 (expandible 50-204800)",
+        "autofocus": "759 puntos fase, 425 puntos contraste",
+        "estabilizacion": "5 ejes, hasta 5.5 stops",
+        "video": "4K 60fps, Full HD 120fps",
+        "visor": "EVF OLED 3.69M puntos",
+        "pantalla": "3 pulgadas táctil inclinable",
+        "slots_tarjeta": "Dual SD UHS-II",
+        "bateria": "530 disparos por carga"
+    },
+    "incluye": ["Cuerpo de cámara", "Batería", "Cargador", "Correa", "Cable USB-C"],
+    "lentes_compatibles": ["Montura E Sony", "Adaptador para montura A"],
+    "stock": 45,
+    "garantia": "3 años",
+    "envio_gratis": true,
+    "tiempo_envio": "3-5 días hábiles",
+    "calificacion": 4.9,
+    "reviews": 560,
+    "tags": ["cámara", "mirrorless", "full-frame", "profesional", "4K", "fotografía"]
+}
+

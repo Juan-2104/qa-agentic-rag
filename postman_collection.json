@@ -1,0 +1,161 @@
+{
+  "info": {
+    "_postman_id": "d1f8b5c4-6a79-4a1e-9c7e-collection-id",
+    "name": "QA Agentic RAG",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "qa-agentic-rag"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8000"
+    },
+    {
+      "key": "api_key",
+      "value": "<YOUR_API_KEY>"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "{{api_key}}",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/health",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "health"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Stats",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "{{api_key}}",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/stats",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "stats"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Query - enqueue",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "X-API-Key",
+            "value": "{{api_key}}",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user_id\": \"demo_user\",\n  \"query\": \"What noise-cancelling headphones do you recommend?\",\n  \"conversation_id\": null,\n  \"callback_url\": \"http://localhost:8001/webhook\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/query",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "query"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Query - continue conversation",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "X-API-Key",
+            "value": "{{api_key}}",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user_id\": \"demo_user\",\n  \"query\": \"Do they include a carrying case?\",\n  \"conversation_id\": \"<PUT_CONVERSATION_ID_HERE>\",\n  \"callback_url\": \"http://localhost:8001/webhook\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/query",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "query"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Query - streaming (SSE)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "X-API-Key",
+            "value": "{{api_key}}",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user_id\": \"demo_user\",\n  \"query\": \"Give me a short summary of your best headphones\",\n  \"conversation_id\": null\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/query/stream",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "query",
+            "stream"
+          ]
+        },
+        "description": "Server-Sent Events. Postman may not render streaming nicely; use curl if needed."
+      }
+    }
+  ]
+}

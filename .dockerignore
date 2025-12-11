@@ -1,0 +1,53 @@
+# Ignore version control files
+.git
+.gitignore
+
+# Python cache files
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# IDE/editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Test output
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Docs
+*.md
+!README.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Data mounted as volume in production
+data/vector_store/
+
+# Docker configuration files
+Dockerfile
+docker-compose*.yml
+.dockerignore

@@ -1,0 +1,30 @@
+{
+    "id": "PROD-010",
+    "nombre": "Router WiFi 6E Mesh Pro",
+    "categoria": "Redes",
+    "precio": 399.99,
+    "moneda": "USD",
+    "descripcion": "Sistema WiFi 6E mesh de alto rendimiento para cobertura total del hogar. Tri-band con velocidades hasta 6.6Gbps, ideal para hogares inteligentes con múltiples dispositivos y streaming 4K/8K.",
+    "especificaciones": {
+        "estandar": "WiFi 6E (802.11ax)",
+        "bandas": "Tri-band (2.4GHz + 5GHz + 6GHz)",
+        "velocidad_maxima": "6600Mbps combinado",
+        "cobertura": "Hasta 500m² (pack 2 unidades)",
+        "puertos": "1x 2.5Gbps WAN, 3x Gigabit LAN por nodo",
+        "dispositivos": "Hasta 200 dispositivos simultáneos",
+        "procesador": "Quad-core 1.8GHz",
+        "ram": "1GB",
+        "seguridad": "WPA3, firewall integrado, control parental",
+        "funciones": "QoS gaming, VPN integrada, actualizaciones automáticas"
+    },
+    "contenido_caja": ["2 nodos mesh", "2 cables Ethernet Cat6", "2 adaptadores de corriente", "Guía rápida"],
+    "app_movil": "App iOS/Android para configuración y monitoreo",
+    "stock": 60,
+    "garantia": "3 años",
+    "envio_gratis": true,
+    "tiempo_envio": "2-4 días hábiles",
+    "calificacion": 4.7,
+    "reviews": 680,
+    "tags": ["router", "wifi", "mesh", "WiFi 6E", "red", "hogar inteligente"]
+}
+

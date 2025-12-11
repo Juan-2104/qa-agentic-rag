@@ -1,0 +1,30 @@
+{
+    "id": "PROD-009",
+    "nombre": "Bocina Bluetooth Portátil Max",
+    "categoria": "Audio",
+    "precio": 179.99,
+    "moneda": "USD",
+    "descripcion": "Bocina Bluetooth portátil con sonido potente de 360 grados. Resistente al agua y polvo IP67, batería de 24 horas y función de power bank para cargar tus dispositivos.",
+    "especificaciones": {
+        "potencia": "40W (2x20W estéreo)",
+        "driver": "2x woofers 52mm + 2x tweeters pasivos",
+        "respuesta_frecuencia": "50Hz - 20kHz",
+        "bluetooth": "5.0 con alcance 30m",
+        "bateria": "24 horas reproducción, 7800mAh",
+        "carga": "USB-C, carga completa 4 horas",
+        "resistencia": "IP67 (sumergible 1m, 30min)",
+        "power_bank": "Salida USB-A 5V/2A",
+        "funciones": "TWS pareado estéreo, manos libres, asistente de voz",
+        "peso": "960g"
+    },
+    "colores_disponibles": ["Negro", "Azul Marino", "Verde Militar", "Naranja"],
+    "incluye": ["Cable USB-C", "Mosquetón", "Manual"],
+    "stock": 250,
+    "garantia": "2 años",
+    "envio_gratis": true,
+    "tiempo_envio": "1-2 días hábiles",
+    "calificacion": 4.6,
+    "reviews": 1890,
+    "tags": ["bocina", "bluetooth", "portátil", "resistente agua", "outdoor", "power bank"]
+}
+

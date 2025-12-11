@@ -1,0 +1,29 @@
+{
+    "id": "PROD-004",
+    "nombre": "Smartwatch Fitness Elite",
+    "categoria": "Wearables",
+    "precio": 279.99,
+    "moneda": "USD",
+    "descripcion": "El Smartwatch Fitness Elite es tu compañero perfecto para un estilo de vida activo. Monitoreo avanzado de salud, GPS integrado, resistencia al agua hasta 50m y más de 100 modos deportivos.",
+    "especificaciones": {
+        "pantalla": "1.4 pulgadas AMOLED, always-on",
+        "resolucion": "466x466 pixels",
+        "sensores": "Ritmo cardíaco, SpO2, temperatura, estrés, sueño",
+        "gps": "GPS + GLONASS + Galileo",
+        "resistencia_agua": "5ATM (50 metros)",
+        "bateria": "14 días uso normal, 7 días GPS activo",
+        "conectividad": "Bluetooth 5.2, WiFi",
+        "compatibilidad": "iOS 12+ / Android 8+",
+        "modos_deporte": "100+ modos incluyendo natación"
+    },
+    "colores_disponibles": ["Negro", "Plata", "Rosa Gold"],
+    "correas_incluidas": ["Silicona deportiva", "Correa adicional textil"],
+    "stock": 320,
+    "garantia": "2 años",
+    "envio_gratis": true,
+    "tiempo_envio": "1-2 días hábiles",
+    "calificacion": 4.6,
+    "reviews": 1580,
+    "tags": ["smartwatch", "fitness", "salud", "GPS", "deportes", "wearable"]
+}
+

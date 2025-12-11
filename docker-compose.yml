@@ -1,0 +1,64 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: qa-agentic-rag-api
+    ports:
+      - "8000:8000"
+    environment:
+      - API_HOST=0.0.0.0
+      - API_PORT=8000
+      - DEBUG_MODE=${DEBUG_MODE:-false}
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      - LOG_FORMAT=${LOG_FORMAT:-json}
+      - API_KEY=${API_KEY:-}
+      - LLM_PROVIDER=${LLM_PROVIDER:-openai}
+      - LLM_MODEL=${LLM_MODEL:-gpt-4o-mini}
+      - LLM_TEMPERATURE=${LLM_TEMPERATURE:-0.1}
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - RETRIEVER_TOP_K=${RETRIEVER_TOP_K:-3}
+      - SIMILARITY_THRESHOLD=${SIMILARITY_THRESHOLD:-0.5}
+      - CALLBACK_URL=${CALLBACK_URL:-http://webhook:8001/webhook}
+      - CALLBACK_TIMEOUT=${CALLBACK_TIMEOUT:-30}
+      - VECTOR_STORE_PATH=/app/data/vector_store
+    volumes:
+      - vector_store_data:/app/data/vector_store
+      - ./data/products:/app/data/products:ro
+    depends_on:
+      - webhook
+    networks:
+      - qa-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  webhook:
+    image: python:3.11-slim
+    container_name: qa-agentic-rag-webhook
+    working_dir: /app
+    volumes:
+      - ./:/app:ro
+    ports:
+      - "8001:8001"
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: python scripts/webhook_server.py
+    networks:
+      - qa-network
+    restart: unless-stopped
+
+volumes:
+  vector_store_data:
+    driver: local
+    name: qa-agentic-rag-vectors
+
+networks:
+  qa-network:
+    driver: bridge
+    name: qa-agentic-rag-network

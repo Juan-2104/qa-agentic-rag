@@ -1,0 +1,32 @@
+{
+    "id": "PROD-007",
+    "nombre": "Monitor UltraWide 34 Curvo",
+    "categoria": "Monitores",
+    "precio": 599.99,
+    "moneda": "USD",
+    "descripcion": "Monitor curvo ultrawide de 34 pulgadas perfecto para productividad y gaming. Panel IPS de alta calidad con resolución WQHD, 144Hz y compatibilidad con HDR400 para colores vibrantes.",
+    "especificaciones": {
+        "tamaño": "34 pulgadas",
+        "curvatura": "1500R",
+        "resolucion": "3440x1440 (WQHD)",
+        "panel": "IPS",
+        "frecuencia": "144Hz",
+        "tiempo_respuesta": "1ms (MPRT)",
+        "hdr": "DisplayHDR 400",
+        "brillo": "400 nits",
+        "contraste": "1000:1",
+        "puertos": "2x HDMI 2.0, DisplayPort 1.4, USB-C 65W PD",
+        "ajustes": "Altura, inclinación, giro"
+    },
+    "compatible_con": ["G-Sync Compatible", "FreeSync Premium"],
+    "incluye": ["Cable HDMI", "Cable DisplayPort", "Cable USB-C", "Cable de alimentación"],
+    "stock": 85,
+    "garantia": "3 años",
+    "envio_gratis": false,
+    "costo_envio": 29.99,
+    "tiempo_envio": "5-7 días hábiles",
+    "calificacion": 4.7,
+    "reviews": 1120,
+    "tags": ["monitor", "ultrawide", "curvo", "gaming", "productividad", "144Hz"]
+}
+

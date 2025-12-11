@@ -1,0 +1,27 @@
+{
+    "id": "PROD-002",
+    "nombre": "Laptop UltraBook Pro 15",
+    "categoria": "Computadoras",
+    "precio": 1299.99,
+    "moneda": "USD",
+    "descripcion": "La UltraBook Pro 15 combina potencia y portabilidad. Con procesador Intel Core i7 de 13va generación, pantalla 4K y diseño ultradelgado de aluminio. Ideal para profesionales creativos y desarrolladores.",
+    "especificaciones": {
+        "pantalla": "15.6 pulgadas 4K OLED, 60Hz",
+        "procesador": "Intel Core i7-13700H",
+        "ram": "16GB DDR5",
+        "almacenamiento": "512GB NVMe SSD",
+        "grafica": "NVIDIA RTX 4060 6GB",
+        "bateria": "72Wh, hasta 10 horas",
+        "peso": "1.8kg",
+        "puertos": "2x USB-C Thunderbolt 4, USB-A 3.2, HDMI 2.1, lector SD",
+        "sistema_operativo": "Windows 11 Pro"
+    },
+    "stock": 75,
+    "garantia": "3 años",
+    "envio_gratis": true,
+    "tiempo_envio": "3-5 días hábiles",
+    "calificacion": 4.7,
+    "reviews": 890,
+    "tags": ["laptop", "ultrabook", "profesional", "4k", "desarrollo", "diseño"]
+}
+

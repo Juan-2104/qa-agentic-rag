@@ -1,0 +1,29 @@
+{
+    "id": "PROD-003",
+    "nombre": "Auriculares Wireless Pro Max",
+    "categoria": "Audio",
+    "precio": 349.99,
+    "moneda": "USD",
+    "descripcion": "Auriculares inalámbricos premium con cancelación activa de ruido de última generación. Audio espacial 3D, hasta 30 horas de batería y comodidad excepcional para sesiones prolongadas.",
+    "especificaciones": {
+        "tipo": "Over-ear circumaural",
+        "driver": "40mm con diafragma de titanio",
+        "respuesta_frecuencia": "4Hz - 40kHz",
+        "cancelacion_ruido": "ANC híbrido adaptativo",
+        "bateria": "30 horas (ANC on), 40 horas (ANC off)",
+        "carga_rapida": "10 min = 3 horas",
+        "conectividad": "Bluetooth 5.3, cable 3.5mm incluido",
+        "peso": "250g",
+        "plegable": true,
+        "microfono": "4 micrófonos con reducción de ruido"
+    },
+    "colores_disponibles": ["Negro Mate", "Plata", "Azul Medianoche"],
+    "stock": 200,
+    "garantia": "2 años",
+    "envio_gratis": true,
+    "tiempo_envio": "1-2 días hábiles",
+    "calificacion": 4.9,
+    "reviews": 2100,
+    "tags": ["auriculares", "wireless", "ANC", "premium", "audio", "bluetooth"]
+}
+

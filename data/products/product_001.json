@@ -1,0 +1,27 @@
+{
+    "id": "PROD-001",
+    "nombre": "Smartphone Galaxy Pro X",
+    "categoria": "Electrónica",
+    "precio": 899.99,
+    "moneda": "USD",
+    "descripcion": "El Galaxy Pro X es nuestro smartphone insignia con pantalla AMOLED de 6.7 pulgadas, procesador de última generación y cámara de 108MP. Perfecto para fotografía profesional y gaming móvil.",
+    "especificaciones": {
+        "pantalla": "6.7 pulgadas AMOLED, 120Hz",
+        "procesador": "Snapdragon 8 Gen 3",
+        "ram": "12GB",
+        "almacenamiento": "256GB (expandible hasta 1TB)",
+        "camara_principal": "108MP + 12MP ultra wide + 10MP telephoto",
+        "camara_frontal": "32MP",
+        "bateria": "5000mAh con carga rápida 65W",
+        "sistema_operativo": "Android 14",
+        "conectividad": "5G, WiFi 6E, Bluetooth 5.3, NFC"
+    },
+    "stock": 150,
+    "garantia": "2 años",
+    "envio_gratis": true,
+    "tiempo_envio": "2-3 días hábiles",
+    "calificacion": 4.8,
+    "reviews": 1250,
+    "tags": ["smartphone", "5g", "cámara profesional", "gaming", "premium"]
+}
+

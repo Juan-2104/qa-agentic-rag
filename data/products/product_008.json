@@ -1,0 +1,30 @@
+{
+    "id": "PROD-008",
+    "nombre": "Teclado Mecánico RGB Pro",
+    "categoria": "Periféricos",
+    "precio": 149.99,
+    "moneda": "USD",
+    "descripcion": "Teclado mecánico gaming con switches intercambiables hot-swap, iluminación RGB por tecla personalizable y construcción premium en aluminio. Ideal para gamers competitivos y mecanógrafos exigentes.",
+    "especificaciones": {
+        "tipo": "Mecánico hot-swappable",
+        "switches": "Cherry MX Red (incluidos), compatible con todos los switches MX",
+        "layout": "Full-size 104 teclas / TKL 87 teclas disponible",
+        "iluminacion": "RGB por tecla, 16.8M colores",
+        "material": "Marco de aluminio anodizado",
+        "keycaps": "PBT double-shot",
+        "polling_rate": "1000Hz",
+        "anti_ghosting": "N-Key Rollover completo",
+        "conexion": "USB-C desmontable, cable trenzado 1.8m",
+        "software": "Companion app para personalización"
+    },
+    "extras_incluidos": ["Extractor de keycaps", "Extractor de switches", "Keycaps adicionales"],
+    "colores_disponibles": ["Negro", "Blanco"],
+    "stock": 180,
+    "garantia": "2 años",
+    "envio_gratis": true,
+    "tiempo_envio": "1-3 días hábiles",
+    "calificacion": 4.8,
+    "reviews": 2340,
+    "tags": ["teclado", "mecánico", "gaming", "RGB", "hot-swap", "Cherry MX"]
+}
+
